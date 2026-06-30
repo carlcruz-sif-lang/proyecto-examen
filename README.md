@@ -1,2 +1,2 @@
 # proyecto-examen
-Examen con Git
+Examen con Git Hub, primera practica.
